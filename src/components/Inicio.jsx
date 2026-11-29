@@ -1,10 +1,10 @@
 function Contenido() {
     return (
         <>
-            <main className="content-wrap">
+            <div>
                 <h1>Bienvenido</h1>
                 <h4>Single Page Application (SPA) con React</h4>
-            </main>
+            </div>
         </>
     )
 }

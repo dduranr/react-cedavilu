@@ -7,21 +7,19 @@ function Aspirantes() {
     
     return (
         <>
-            <main className="content-wrap">
-                <section className="content">
-                    <h2>Aspirantes</h2>
-                    <article className="person-boxes">
-                        {
-                            aspirantes.map((aspirante)=>(
-                                <AspirantesCard 
-                                    key={aspirante.id}
-                                    aspirante={aspirante}
-                                />    
-                            ))
-                        }
-                    </article>
-                </section>
-            </main>
+            <section className="content">
+                <h2>Aspirantes</h2>
+                <article className="person-boxes">
+                    {
+                        aspirantes.map((aspirante)=>(
+                            <AspirantesCard 
+                                key={aspirante.id}
+                                aspirante={aspirante}
+                            />    
+                        ))
+                    }
+                </article>
+            </section>
         </>
     );
 }
