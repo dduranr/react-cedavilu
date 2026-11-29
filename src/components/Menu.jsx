@@ -15,7 +15,6 @@ import { aspirantesLouder } from '../loaders/aspirantesLoader';
 function Layout() {
     return (
         <>
-            {/* Esto es un comentario en JSX*/}
             <header className="menu-wrap">
                 <figure className="user">
                     <div className="user-avatar">
@@ -69,7 +68,7 @@ function Layout() {
                     </section>
                 </nav>
             </header>
-            <main>
+            <main className="content-wrap">
                 <Outlet/>
             </main>
         </>
