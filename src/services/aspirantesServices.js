@@ -1,5 +1,4 @@
-const API_URL = "https://randomuser.me/api/?results=12&nat=es";
-// const API_URL = "https://randomuser.me/api/1.4/?format=json&nat=es,us&page=1&results=9&seed=abc";
+const API_URL = "https://randomuser.me/api/?results=30&nat=es,en";
 
 /**
  * Estructura de datos normalizada para un aspirante devuelto por el servicio.

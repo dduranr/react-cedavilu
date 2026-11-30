@@ -7,8 +7,12 @@
 
 import { StrictMode } from 'react'
 import { createRoot } from 'react-dom/client'
+import { QueryClient, QueryClientProvider } from '@tanstack/react-query'
 import './index.css'
 import App from './App.jsx'
+
+
+const queryClient = new QueryClient({})
 
 /**
  * Montaje de la aplicación en el DOM:
@@ -18,10 +22,13 @@ import App from './App.jsx'
  * 3. `.render(...)`: Dibuja los componentes en pantalla aplicando el siguiente árbol:
  *    - `<StrictMode>`: Herramienta de desarrollo que ayuda a detectar prácticas obsoletas, efectos secundarios 
  *      mal estructurados y advertencias de buenas prácticas ejecutando verificaciones adicionales.
- *    - `<App />`: Componente raíz principal que contiene la estructura visual y de navegación del dashboard.
+*    - `<QueryClientProvider>`: Es la herramienta TanStack Query para  
+*    - `<App />`: Componente raíz principal que contiene la estructura visual y de navegación del dashboard.
  */
 createRoot(document.getElementById('root')).render(
   <StrictMode>
-    <App />
+    <QueryClientProvider client={queryClient}>
+      <App />
+    </QueryClientProvider>
   </StrictMode>,
 )
