@@ -1,3 +1,11 @@
+/**
+ * Componente Acceso
+ * 
+ * Barra lateral de búsqueda y acciones de usuario (agregar usuario, perfil, cerrar sesión).
+ * 
+ * @component
+ * @returns {JSX.Element} Elemento aside con la barra de búsqueda y botones de control de usuario.
+ */
 function Acceso() {
     return(
         <>
