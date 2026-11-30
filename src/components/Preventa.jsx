@@ -1,4 +1,14 @@
 import recursos_humanos from "../assets/img/banner.jpg"
+
+/**
+ * Componente Preventa
+ * 
+ * Muestra la información comercial de búsqueda y selección de talento humano
+ * para empresas, incluyendo un banner ilustrativo.
+ * 
+ * @component
+ * @returns {JSX.Element} Encabezado y sección descriptiva de preventa de servicios.
+ */
 function Preventa() {
     return (
         <>
