@@ -2,6 +2,7 @@ import logo from '../assets/img/logo.png';
 import Inicio from './Inicio';
 import Preventa from './Preventa';
 import Aspirantes from './Aspirantes';
+import Aspirantes2 from './Aspirantes2';
 import Profesiones from './Profesiones';
 import {
     Link,               // Permite la navegación entre diferentes rutas de la SPA sin recargar la página completa.
@@ -67,7 +68,13 @@ function MenuLayout() {
                             <li>
                                 <Link to="/aspirantes">
                                     <i className="bi bi-person" style={{ fontSize: "1.2rem", color: "cornflowerblue" }}></i>
-                                    - Aspirantes
+                                    - Aspirantes <sup>(React Router DOM)</sup>
+                                </Link>
+                            </li>
+                            <li>
+                                <Link to="/aspirantes2">
+                                    <i className="bi bi-person" style={{ fontSize: "1.2rem", color: "cornflowerblue" }}></i>
+                                    - Aspirantes <sup>(TanStack Query)</sup>
                                 </Link>
                             </li>
                             <li>
@@ -150,6 +157,10 @@ function Menu() {
                     path: 'aspirantes',
                     element: <Aspirantes/>,
                     loader: aspirantesLoader
+                },
+                {
+                    path: 'aspirantes2',
+                    element: <Aspirantes2/>
                 },
                 {
                     path: 'profesiones',
